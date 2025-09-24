@@ -1,0 +1,1 @@
+This folder contains the FastAPI app. See project root README.md for usage.
